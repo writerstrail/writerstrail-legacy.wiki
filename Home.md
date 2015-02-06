@@ -6,7 +6,7 @@ This place is reserved to store the main documentation and help about the featur
 
 ## Table of contents
 
-* Introduction
+* [[Introduction]]
 * Getting started
 * Resources
  * Project
