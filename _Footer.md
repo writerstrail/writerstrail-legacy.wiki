@@ -1,0 +1,1 @@
+[![Writer's Trail](http://writerstrail.georgemarques.com.br/images/writerstrail-brand.png)](http://writerstrail.georgemarques.com.br)
