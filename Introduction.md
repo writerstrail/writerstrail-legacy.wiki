@@ -1,5 +1,3 @@
-# Introduction
-
 Writer's Trail was inspired by [NaNoWriMo](http://nanowrimo.org). Their proposal is to make a worldwide online event where people write 50,000 words of a novel in November. And they display a nice chart that shows your progress through the month.
 
 [I](http://georgemarques.com.br) wanted to have something like that not only in November, but whenever I wanted and with any amount of words I intended to reach. And there I started to think about a software to do that.
