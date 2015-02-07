@@ -2,7 +2,7 @@ There are currently four kinds of resources in the Writer's Trail platform.
 
 ## [[Projects]]
 
-Those are any written work that want to keep track. If it's a novel or a monograph, it's up to you. Even if you don't have a particular target, you can it as a project.
+Those are any written work that want to keep track. If it's a novel or a monograph, it's up to you. Even if you don't have a particular target, you can add it as a project.
 
 ## [[Genres]]
 
