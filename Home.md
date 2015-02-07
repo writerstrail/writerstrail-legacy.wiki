@@ -7,12 +7,12 @@ This place is reserved to store the main documentation and help about the featur
 ## Table of contents
 
 * [[Introduction]]
-* Getting started
-* Resources
- * Project
- * Session
- * Target
- * Genre
-* Statistics
+* [[Getting started]]
+* [[Resources]]
+ * [[Projects]]
+ * [[Sessions]]
+ * [[Targets]]
+ * [[Genres]]
+* [[Statistics]]
 
 Any issue, send a [feedback on the website](http://writerstrail.georgemarques.com.br/feedback) or contact us via [Twitter](https://twitter.com/writerstrail ) or [Facebook](https://facebook.com/writerstrail).
