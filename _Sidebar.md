@@ -1,5 +1,6 @@
 ## Table of contents
 
+* [[Home]]
 * [[Introduction]]
 * [[Getting started]]
 * [[Resources]]
